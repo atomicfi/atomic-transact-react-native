@@ -2665,27 +2665,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@expo/config-plugins@npm:^58.0.9":
-  version: 58.0.13
-  resolution: "@expo/config-plugins@npm:58.0.13"
-  dependencies:
-    "@expo/config-types": "npm:^58.0.3"
-    "@expo/json-file": "npm:~11.2.1"
-    "@expo/plist": "npm:^0.10.2"
-    "@expo/require-utils": "npm:^58.0.6"
-    "@expo/sdk-runtime-versions": "npm:^1.0.1"
-    chalk: "npm:^4.1.2"
-    debug: "npm:^4.3.5"
-    semver: "npm:^7.7.4"
-    slugify: "npm:^1.6.6"
-    tinyglobby: "npm:^0.2.15"
-    xcode: "npm:^4.0.0"
-    xml2js: "npm:0.6.0"
-  checksum: 10/4471477bb59c3f6072411b73d288022014148a9ab1cdb12d767b08361b45dd99963a8ac4993649574c64b80a55d7947c6b81fc52705ec84a6a4969a0c913e3dd
-  languageName: node
-  linkType: hard
-
-"@expo/config-plugins@npm:~58.0.14":
+"@expo/config-plugins@npm:^58.0.9, @expo/config-plugins@npm:~58.0.14":
   version: 58.0.14
   resolution: "@expo/config-plugins@npm:58.0.14"
   dependencies:
