@@ -15,6 +15,8 @@ Pod::Spec.new do |s|
   s.source       = { :git => "https://github.com/atomicfi/atomic-transact-react-native.git", :tag => "#{s.version}" }
 
   s.source_files = "ios/*.{h,m,mm,swift}"
+  # The Swift Package Manager manifest matches the glob above but is not pod source.
+  s.exclude_files = "ios/Package.swift"
 
   s.vendored_frameworks = [
     "ios/frameworks/AtomicTransact.xcframework",
