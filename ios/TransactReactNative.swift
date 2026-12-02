@@ -1,8 +1,16 @@
 import AtomicTransact
 import UIKit
+#if SWIFT_PACKAGE
+// CocoaPods exposes the React headers through the bridging header in this
+// pod's umbrella header. SwiftPM has no bridging headers, so import them.
+import React
+#endif
 
+// Public so the class symbol stays visible to TransactReactNative.m, which registers it with React
+// Native. Under SwiftPM that file builds as a separate target, and a Release build hides internal
+// symbols from other targets.
 @objc(TransactReactNative)
-class TransactReactNative: RCTEventEmitter {
+public class TransactReactNative: RCTEventEmitter {
 
 	// Data-request continuations keyed by instanceId, so concurrent/overlapping requests across
 	// tasks don't collide (the previous single handler was overwritten — SDK-658).
@@ -337,7 +345,7 @@ class TransactReactNative: RCTEventEmitter {
 		}
 	}
 
-	@objc override func supportedEvents() -> [String] {
+	@objc public override func supportedEvents() -> [String] {
 		return ["onInteraction", "onDataRequest", "onLaunch", "onFinish", "onClose", "onCleanup", "onError", "onAuthStatusUpdate", "onTaskStatusUpdate", "onDebugLog"]
 	}
 }
