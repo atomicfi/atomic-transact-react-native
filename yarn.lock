@@ -56,7 +56,7 @@ __metadata:
     "@eslint/js": "npm:^9.39.4"
     "@evilmartians/lefthook": "npm:^2.1.6"
     "@expo/config-plugins": "npm:^58.0.9"
-    "@react-native/babel-preset": "npm:0.88.1"
+    "@react-native/babel-preset": "npm:0.88.2"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.3.0"
     "@types/react": "npm:^19.3.0"
@@ -71,7 +71,7 @@ __metadata:
     jest: "npm:^30.3.0"
     prettier: "npm:^3.8.3"
     react: "npm:19.3.0"
-    react-native: "npm:0.88.1"
+    react-native: "npm:0.88.2"
     react-native-builder-bob: "npm:^0.44.1"
     typescript: "npm:~6.0.3"
   peerDependencies:
@@ -3982,16 +3982,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/babel-plugin-codegen@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/babel-plugin-codegen@npm:0.88.1"
-  dependencies:
-    "@babel/traverse": "npm:^7.29.0"
-    "@react-native/codegen": "npm:0.88.1"
-  checksum: 10/96d70509d7a108cb2d59e7da55e9eb444e85fd76e9fffa2bd61a40e55cae6c0b20a7bd7158e19be96c3e387376121cd6cd38e4a98a796b71c3b7a213546f81f4
-  languageName: node
-  linkType: hard
-
 "@react-native/babel-plugin-codegen@npm:0.88.2":
   version: 0.88.2
   resolution: "@react-native/babel-plugin-codegen@npm:0.88.2"
@@ -4002,9 +3992,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/babel-preset@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/babel-preset@npm:0.88.1"
+"@react-native/babel-preset@npm:0.88.2":
+  version: 0.88.2
+  resolution: "@react-native/babel-preset@npm:0.88.2"
   dependencies:
     "@babel/core": "npm:^7.25.2"
     "@babel/plugin-proposal-export-default-from": "npm:^7.24.7"
@@ -4035,30 +4025,13 @@ __metadata:
     "@babel/plugin-transform-runtime": "npm:^7.24.7"
     "@babel/plugin-transform-typescript": "npm:^7.25.2"
     "@babel/plugin-transform-unicode-regex": "npm:^7.24.7"
-    "@react-native/babel-plugin-codegen": "npm:0.88.1"
+    "@react-native/babel-plugin-codegen": "npm:0.88.2"
     babel-plugin-transform-flow-enums: "npm:^0.0.2"
     flow-parser: "npm:0.327.0"
     react-refresh: "npm:^0.14.0"
   peerDependencies:
     "@babel/core": "*"
-  checksum: 10/c30e22edcb5e42c6f47493739302e0c29457761b8d8e918ef1bcc6b713d30abd1c2e6e434e82c7f8d4a29cc8a5cd7791bbb583b89863bd225323bec9a48a62ac
-  languageName: node
-  linkType: hard
-
-"@react-native/codegen@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/codegen@npm:0.88.1"
-  dependencies:
-    "@babel/core": "npm:^7.25.2"
-    "@babel/parser": "npm:^7.29.0"
-    flow-parser: "npm:0.327.0"
-    invariant: "npm:^2.2.4"
-    nullthrows: "npm:^1.1.1"
-    tinyglobby: "npm:^0.2.15"
-    yargs: "npm:^17.6.2"
-  peerDependencies:
-    "@babel/core": "*"
-  checksum: 10/f19ce4e5322779e122027ce060a4fd850a0fc1336b46bcd9245a40c6c5e1c9bbac2552e3661a113d9b2b4447959b810728539cb856e24ea072939375f711c858
+  checksum: 10/b095394bf621ba9487df964ef5e1e04c23fe2d67258beb93601fb3fc6e4cd2dd880ca2cbb3ec98f401d723475ab92233706f0cc5fb373ce2c16f56836454320f
   languageName: node
   linkType: hard
 
@@ -4079,12 +4052,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/community-cli-plugin@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/community-cli-plugin@npm:0.88.1"
+"@react-native/community-cli-plugin@npm:0.88.2":
+  version: 0.88.2
+  resolution: "@react-native/community-cli-plugin@npm:0.88.2"
   dependencies:
-    "@react-native/asset-utils": "npm:0.88.1"
-    "@react-native/dev-middleware": "npm:0.88.1"
+    "@react-native/asset-utils": "npm:0.88.2"
+    "@react-native/dev-middleware": "npm:0.88.2"
     commander: "npm:^12.0.0"
     debug: "npm:^4.4.0"
     invariant: "npm:^2.2.4"
@@ -4092,20 +4065,13 @@ __metadata:
     semver: "npm:^7.1.3"
   peerDependencies:
     "@react-native-community/cli": "*"
-    "@react-native/metro-config": 0.88.1
+    "@react-native/metro-config": 0.88.2
   peerDependenciesMeta:
     "@react-native-community/cli":
       optional: true
     "@react-native/metro-config":
       optional: true
-  checksum: 10/fdbc4f8c98ec796af27712ee340b7b0e3112eba8a0a1e88eef449ad944780bc73ea39841b1e9f4cda15b1c99d7fefd9d3d9c94973d0f0f3e0077762976a74bcd
-  languageName: node
-  linkType: hard
-
-"@react-native/debugger-frontend@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/debugger-frontend@npm:0.88.1"
-  checksum: 10/a0611405466bee1eb1b0c7f878f1d2aa1ce1c8ee9b22c06bcdad0d95ac1e481b816c4c7d6e8ad2718c4dd904174ee2d4afb33fa552ba2c370f0ceda8f3998bdb
+  checksum: 10/a012c9c8ce85dadf6aa31045f7666d7d870222fa1f747e343fb87fd1440af04c10982715f494eb9e68a72ed4457456db613fd6ec7ba724eac062ea986f553085
   languageName: node
   linkType: hard
 
@@ -4113,17 +4079,6 @@ __metadata:
   version: 0.88.2
   resolution: "@react-native/debugger-frontend@npm:0.88.2"
   checksum: 10/f56d703754f8dac4f1894a3d317c00d96b51b71d4267b38d6a08f0507ffe4aafd843d0daba738ef30fd66a4f12f062196f41000bdd4229964a0fbecbe4b28687
-  languageName: node
-  linkType: hard
-
-"@react-native/debugger-shell@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/debugger-shell@npm:0.88.1"
-  dependencies:
-    cross-spawn: "npm:^7.0.6"
-    debug: "npm:^4.4.0"
-    fb-dotslash: "npm:0.5.8"
-  checksum: 10/22bd9512313bd0866220426dc4d774d35bb50b928c5bb184a3496cb133ad6b18b8e550cb73a2b69c58848cee0e50067a6fc6222da7f6ffb2482badf263c6c0bc
   languageName: node
   linkType: hard
 
@@ -4135,24 +4090,6 @@ __metadata:
     debug: "npm:^4.4.0"
     fb-dotslash: "npm:0.5.8"
   checksum: 10/adfd39f7111a667db9c810504bbfd640c69da64449e39415977aa7ec482e06edc23a4f15ab94f86d5b64aa1d6b4e5bc986df6d5837c31036748d1f3380f6fb38
-  languageName: node
-  linkType: hard
-
-"@react-native/dev-middleware@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/dev-middleware@npm:0.88.1"
-  dependencies:
-    "@isaacs/ttlcache": "npm:^1.4.1"
-    "@react-native/debugger-frontend": "npm:0.88.1"
-    "@react-native/debugger-shell": "npm:0.88.1"
-    connect: "npm:^3.6.5"
-    debug: "npm:^4.4.0"
-    invariant: "npm:^2.2.4"
-    nullthrows: "npm:^1.1.1"
-    open: "npm:^8.4.2"
-    serve-static: "npm:^1.16.2"
-    ws: "npm:^7.5.10"
-  checksum: 10/e6d9e6fbb7aed359ca6d01b20d9a9294ad4df9e18e33a85e7b8d85c4fc1259580ee62b5222426cc8f36aa3247ca269f0b1b074979aab64b5634f5a69c5a88419
   languageName: node
   linkType: hard
 
@@ -4174,10 +4111,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/gradle-plugin@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/gradle-plugin@npm:0.88.1"
-  checksum: 10/8d69b65c947d8c7053310d29e399ee12bfbbfc36ab6b92f06890d23adddaad88e65583951d3333ba08eaebf4c3a6abf82668d499063da445c6829864a9e52019
+"@react-native/gradle-plugin@npm:0.88.2":
+  version: 0.88.2
+  resolution: "@react-native/gradle-plugin@npm:0.88.2"
+  checksum: 10/b9a0caa07202f91e669f742b6dd57ed39e8c8394bdc087822a6a1b6004fcfe66061f7fa5423a64968c9e739416199eddfa5a38796153f087823aafe4c43c0b1c
   languageName: node
   linkType: hard
 
@@ -4195,20 +4132,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/virtualized-lists@npm:0.88.1":
-  version: 0.88.1
-  resolution: "@react-native/virtualized-lists@npm:0.88.1"
+"@react-native/normalize-colors@npm:0.88.2":
+  version: 0.88.2
+  resolution: "@react-native/normalize-colors@npm:0.88.2"
+  checksum: 10/149e7d4bc9d47b18262e5ce3cc121b5efe54841ba7f256e6f58274365f61f3a901e0cc1e708671a85efac7ba15aa71abec2cf9cb67c52ce40471017d67081ac5
+  languageName: node
+  linkType: hard
+
+"@react-native/virtualized-lists@npm:0.88.2":
+  version: 0.88.2
+  resolution: "@react-native/virtualized-lists@npm:0.88.2"
   dependencies:
     invariant: "npm:^2.2.4"
     nullthrows: "npm:^1.1.1"
   peerDependencies:
     "@types/react": ^19.2.0
     react: "*"
-    react-native: 0.88.1
+    react-native: 0.88.2
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/8adb2391497826ec5f734b09fa28189dddbc24db0be6302e6e9b73dfb87ec49fd83fa67d0c44eea972421678fafa9fe2e7e0798d18e5c02e7c0bab6efc5b7adc
+  checksum: 10/b0645934480b5fd3053be0945c05a35848a85de0d880bec473db6d3b3d460fba7c4506a660cd6270f5c93f19f9548883277bfb90937b083c7185930c074ad153
   languageName: node
   linkType: hard
 
@@ -5115,7 +5059,7 @@ __metadata:
     expo-build-properties: "npm:~58.0.11"
     expo-status-bar: "npm:~58.0.3"
     react: "npm:19.3.0"
-    react-native: "npm:0.88.1"
+    react-native: "npm:0.88.2"
     typescript: "npm:~6.0.3"
   languageName: unknown
   linkType: soft
@@ -7148,9 +7092,9 @@ __metadata:
     expo-updates: "npm:~58.0.23"
     prettier: "npm:^3.8.3"
     react: "npm:19.3.0"
-    react-native: "npm:0.88.1"
+    react-native: "npm:0.88.2"
     react-native-safe-area-context: "npm:~5.11.1"
-    react-native-screens: "npm:~4.30.0"
+    react-native-screens: "npm:~4.31.0"
     typescript: "npm:~6.0.3"
   languageName: unknown
   linkType: soft
@@ -11301,29 +11245,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-screens@npm:~4.30.0":
-  version: 4.30.1
-  resolution: "react-native-screens@npm:4.30.1"
+"react-native-screens@npm:~4.31.0":
+  version: 4.31.0
+  resolution: "react-native-screens@npm:4.31.0"
   dependencies:
     react-freeze: "npm:^1.0.0"
     warn-once: "npm:^0.1.0"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10/a832e7830251fdd2a99cfe685a5b07203110e380462a2b9bfb79700d4e54a527190fefea75ad550660ed38d1666ed435e978057089148cbfdf4e368eadff8cc3
+  checksum: 10/c5a05d835124b73745f1f106e7a72f0a5ab829cde6ef93b2e7e0e4a8d4a92e4aed63a0fb5bc5eeafd969638dec219473aabb60ee43a0f1ccf1df59eac0b34d3a
   languageName: node
   linkType: hard
 
-"react-native@npm:0.88.1":
-  version: 0.88.1
-  resolution: "react-native@npm:0.88.1"
+"react-native@npm:0.88.2":
+  version: 0.88.2
+  resolution: "react-native@npm:0.88.2"
   dependencies:
-    "@react-native/asset-utils": "npm:0.88.1"
-    "@react-native/codegen": "npm:0.88.1"
-    "@react-native/community-cli-plugin": "npm:0.88.1"
-    "@react-native/gradle-plugin": "npm:0.88.1"
-    "@react-native/normalize-colors": "npm:0.88.1"
-    "@react-native/virtualized-lists": "npm:0.88.1"
+    "@react-native/asset-utils": "npm:0.88.2"
+    "@react-native/codegen": "npm:0.88.2"
+    "@react-native/community-cli-plugin": "npm:0.88.2"
+    "@react-native/gradle-plugin": "npm:0.88.2"
+    "@react-native/normalize-colors": "npm:0.88.2"
+    "@react-native/virtualized-lists": "npm:0.88.2"
     anser: "npm:^1.4.9"
     ansi-regex: "npm:^5.0.0"
     base64-js: "npm:^1.5.1"
@@ -11355,7 +11299,7 @@ __metadata:
       optional: true
   bin:
     react-native: cli.js
-  checksum: 10/8f32d079bb6e54c881dedabd62a566ecfb86419f5b9dd1e67b86f5ba7b858c2147b0d01825ae6b68d90f24cb287a4eb268d68fcaf46961a13b5361974206ff41
+  checksum: 10/b5a8af98b501ec647a140cd114ab97b8c88031b226ebb0caf0c090a72fdc9c82b3de1e2d91991b06e7369bdebcfcfe91cdf9daad00f22536655ac226a7befe5e
   languageName: node
   linkType: hard
 
