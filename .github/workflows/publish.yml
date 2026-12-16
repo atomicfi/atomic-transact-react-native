@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version-file: '.nvmrc'
           registry-url: https://registry.npmjs.org
@@ -70,7 +70,7 @@ jobs:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: echo "version=${RELEASE_TAG#v}" >> "$GITHUB_OUTPUT"
 
-      - uses: linear/linear-release-action@cfd42077dccdc0c26a38589934e2aa11046f57b7
+      - uses: linear/linear-release-action@7c338db3f9f3930c39ad7931e80ff25d4271ba92
         with:
           access_key: ${{ secrets.LINEAR_ACCESS_KEY_REACT_NATIVE }}
           command: sync
@@ -79,7 +79,7 @@ jobs:
           links: |
             Source release=${{ github.event.release.html_url }}
 
-      - uses: linear/linear-release-action@cfd42077dccdc0c26a38589934e2aa11046f57b7
+      - uses: linear/linear-release-action@7c338db3f9f3930c39ad7931e80ff25d4271ba92
         with:
           access_key: ${{ secrets.LINEAR_ACCESS_KEY_REACT_NATIVE }}
           command: complete
