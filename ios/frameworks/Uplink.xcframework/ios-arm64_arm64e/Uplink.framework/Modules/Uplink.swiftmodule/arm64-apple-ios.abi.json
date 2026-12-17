@@ -1819,9 +1819,68 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Function",
+            "name": "trust",
+            "printedName": "trust(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:6Uplink6WorkerC5trust3keySb10Foundation4DataV_tYaF",
+            "mangledName": "$s6Uplink6WorkerC5trust3keySb10Foundation4DataV_tYaF",
+            "moduleName": "Uplink",
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "trusted",
+            "printedName": "trusted()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Foundation.Data]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:6Uplink6WorkerC7trustedSay10Foundation4DataVGyYaF",
+            "mangledName": "$s6Uplink6WorkerC7trustedSay10Foundation4DataVGyYaF",
+            "moduleName": "Uplink",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(controller:existingBrowser:)",
+            "printedName": "init(controller:websiteDataStore:existingBrowser:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1834,6 +1893,21 @@
                 "name": "UIViewController",
                 "printedName": "UIKit.UIViewController",
                 "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebsiteDataStore?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebsiteDataStore",
+                    "printedName": "WebKit.WKWebsiteDataStore",
+                    "usr": "c:objc(cs)WKWebsiteDataStore"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1852,11 +1926,12 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:6Uplink6WorkerC10controller15existingBrowserACSo16UIViewControllerC_9MuppetIOS0E0CSgtYacfc",
-            "mangledName": "$s6Uplink6WorkerC10controller15existingBrowserACSo16UIViewControllerC_9MuppetIOS0E0CSgtYacfc",
+            "usr": "s:6Uplink6WorkerC10controller16websiteDataStore15existingBrowserACSo16UIViewControllerC_So09WKWebsiteeF0CSg9MuppetIOS0H0CSgtYacfc",
+            "mangledName": "$s6Uplink6WorkerC10controller16websiteDataStore15existingBrowserACSo16UIViewControllerC_So09WKWebsiteeF0CSg9MuppetIOS0H0CSgtYacfc",
             "moduleName": "Uplink",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Convenience"
           },
@@ -2072,13 +2147,20 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
         "declKind": "Import",
         "moduleName": "Uplink",
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Uplink"
       },
       {
         "kind": "Import",
@@ -2547,7 +2629,7 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Shared\/AtomicDebug.swift",
       "kind": "BooleanLiteral",
-      "offset": 1000,
+      "offset": 981,
       "length": 5,
       "value": "false"
     },
@@ -2596,7 +2678,7 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/UMP\/Socket\/Socket.swift",
       "kind": "BooleanLiteral",
-      "offset": 7573,
+      "offset": 7649,
       "length": 5,
       "value": "false"
     },
@@ -3366,14 +3448,14 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/PageHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 19625,
+      "offset": 19746,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/PageHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 19657,
+      "offset": 19778,
       "length": 3,
       "value": "100"
     },
@@ -3387,9 +3469,9 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/PageScripts.swift",
       "kind": "StringLiteral",
-      "offset": 8613,
-      "length": 792,
-      "value": "\"(function() {\n  if (!document.querySelector('[autocomplete=\"one-time-code\"]')) {\n    window.uplinkPasswordManager = document.querySelector(\n      '#uplink-password-manager'\n    )\n\n    if (!window.uplinkPasswordManager) {\n      window.uplinkPasswordManager = document.createElement('input')\n      window.uplinkPasswordManager.id = 'uplink-password-manager'\n      window.uplinkPasswordManager.type = 'password'\n      window.uplinkPasswordManager.style.opacity = '0'\n      window.uplinkPasswordManager.style.height = '0'\n      window.uplinkPasswordManager.style.width = '0'\n      document.body?.appendChild(window.uplinkPasswordManager)\n    }\n  }\n})()\""
+      "offset": 8781,
+      "length": 6401,
+      "value": "\"(function() {\n  const helperId = 'uplink-password-manager'\n  \/\/ A stylesheet change can reveal a code field without a DOM mutation.\n  if (window.uplinkPasswordManagerObserver) {\n    window.uplinkPasswordManagerObserver.refresh()\n    return\n  }\n  if (document.getElementById(helperId)) return\n\n  let helper = null\n  let candidates = []\n  const codeHint =\n    \/\\b(?:[th]?otp\\d*|mfa|2fa|one time (?:code|passcode|password)|(?:verification|security|authentication|auth|sms|email) code)\\b\/i\n\n  function isCodeField(input, labels = []) {\n    if (input === helper || !['text', 'search', 'tel', 'number', 'password'].includes(input.type))\n      return false\n\n    const tokens = (input.getAttribute('autocomplete') || '').toLowerCase().split(\/\\s+\/)\n    if (tokens.includes('one-time-code')) return true\n    \/\/ Ordinary search boxes can mention verification codes in their hints.\n    if (input.type === 'search') return false\n    if (tokens.some(token => ['username', 'current-password', 'new-password', 'cc-csc'].includes(token)))\n      return false\n\n    const hints = [\n      input.id,\n      input.name,\n      input.placeholder,\n      input.getAttribute('aria-label'),\n      ...labels\n    ]\n    return hints.some(hint => {\n      if (!hint) return false\n      const words = hint\n        .replace(\/([A-Z])([A-Z][a-z])\/g, '$1 $2')\n        .replace(\/([a-z])([A-Z])\/g, '$1 $2')\n        .replace(\/[-_\\s]+\/g, ' ')\n        .trim()\n      return codeHint.test(words) || (\/^code$\/i.test(words) && input.inputMode === 'numeric')\n    })\n  }\n\n  \/\/ Some providers keep the inactive step mounted, even with explicit OTP markup.\n  function isActive(input) {\n    if (input.matches(':disabled') || input.closest('[hidden], [inert]')) return false\n    for (let node = input; node; node = node.parentElement) {\n      const style = getComputedStyle(node)\n      if (style.display === 'none' || (node === input && style.visibility === 'hidden')) return false\n    }\n    return true\n  }\n\n  \/\/ Even an invisible password input can suppress iOS code suggestions on MFA steps.\n  function syncHelper() {\n    if (candidates.some(isActive)) {\n      helper?.remove()\n      helper = null\n    } else if (!document.getElementById(helperId) && document.body) {\n      helper = document.createElement('input')\n      helper.id = helperId\n      helper.type = 'password'\n      helper.style.cssText = 'opacity: 0; height: 0; width: 0'\n      document.body.appendChild(helper)\n    }\n  }\n\n  const fieldAttributes = [\n    'autocomplete', 'id', 'name', 'type', 'inputmode', 'placeholder', 'aria-label', 'for'\n  ]\n  const watched = new Set()\n\n  function rescan() {\n    \/\/ Reading input.labels per field repeatedly walks the document in WebKit.\n    const labels = new Map()\n    for (const label of document.querySelectorAll('label')) {\n      const field = label.control\n      if (!field) continue\n      const texts = labels.get(field) || []\n      texts.push(label.textContent || '')\n      labels.set(field, texts)\n    }\n    candidates = Array.from(document.querySelectorAll('input')).filter(input =>\n      isCodeField(input, labels.get(input))\n    )\n\n    \/\/ Any attribute (e.g. data-step) can control CSS visibility. Watch all\n    \/\/ attributes only on code fields and their ancestors.\n    observer.disconnect()\n    watched.clear()\n    observer.observe(document, {\n      subtree: true,\n      childList: true,\n      characterData: true,\n      attributeFilter: candidates.length ? [...fieldAttributes, 'class'] : fieldAttributes\n    })\n    for (const input of candidates) {\n      for (let node = input; node && !watched.has(node); node = node.parentElement) {\n        watched.add(node)\n        observer.observe(node, { attributes: true })\n      }\n    }\n    syncHelper()\n  }\n\n  function affectsCodeFields(record) {\n    const target = record.target instanceof Element ? record.target : record.target.parentElement\n    if (!target) return false\n    if (record.type === 'attributes')\n      return fieldAttributes.includes(record.attributeName) && target.matches('input, label')\n    if (target.closest('label')) return true\n    if (record.type === 'characterData') return false\n    return [...record.addedNodes, ...record.removedNodes].some(node =>\n      node instanceof Element && node.id !== helperId &&\n      (node.matches('input, label') || node.querySelector('input, label'))\n    )\n  }\n\n  function affectsVisibility(record) {\n    const { target, type, attributeName } = record\n    if (type === 'attributes') {\n      if (watched.has(target)) return true\n      \/\/ Sibling selectors can reveal a code field or one of its ancestors.\n      return attributeName === 'class' && target.parentElement != null && watched.has(target.parentElement)\n    }\n    \/\/ Handle both style.textContent replacement and edits to its text node.\n    return target.nodeName === 'STYLE' ||\n      (type === 'characterData' && target.parentElement?.nodeName === 'STYLE')\n  }\n\n  const observer = new MutationObserver(records => {\n    let visibilityChanged = false\n    for (const record of records) {\n      if (affectsCodeFields(record)) {\n        rescan()\n        return\n      }\n      if (candidates.length && affectsVisibility(record)) visibilityChanged = true\n    }\n    if (visibilityChanged) syncHelper()\n  })\n  window.uplinkPasswordManagerObserver = Object.assign(observer, { refresh: syncHelper })\n  rescan()\n})()\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
@@ -3408,63 +3490,70 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "Array",
-      "offset": 1356,
+      "offset": 1444,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "Array",
-      "offset": 1410,
+      "offset": 1498,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "Array",
-      "offset": 1904,
+      "offset": 1992,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "StringLiteral",
-      "offset": 2670,
+      "offset": 3984,
       "length": 13,
       "value": "\"auth-\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "StringLiteral",
-      "offset": 2682,
+      "offset": 3996,
       "length": 24,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
       "kind": "StringLiteral",
-      "offset": 2705,
+      "offset": 4019,
       "length": 24,
       "value": "\"Sec-WebSocket-Protocol\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
-      "kind": "Array",
-      "offset": 3761,
-      "length": 2,
-      "value": "[]"
+      "kind": "BooleanLiteral",
+      "offset": 4476,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Worker\/Worker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4578,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Uplink.swift",
       "kind": "StringLiteral",
-      "offset": 860,
+      "offset": 877,
       "length": 26,
       "value": "\"https:\/\/api.uplink.build\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Uplink\/Uplink.swift",
       "kind": "StringLiteral",
-      "offset": 1811,
+      "offset": 2742,
       "length": 8,
       "value": "\"uplink\""
     }

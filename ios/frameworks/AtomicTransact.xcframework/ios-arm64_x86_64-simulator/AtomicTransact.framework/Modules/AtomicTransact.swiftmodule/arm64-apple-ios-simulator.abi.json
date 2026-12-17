@@ -6,6 +6,74 @@
     "children": [
       {
         "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SafariServices",
+        "printedName": "SafariServices",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -28478,7 +28546,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(publicToken:scope:tasks:linkedAccount:deferredPaymentMethodStrategy:theme:language:sessionContext:deeplink:metadata:search:handoff:experiments:features:customer:uplinkSessionUrl:)",
+            "printedName": "init(publicToken:scope:tasks:linkedAccount:deferredPaymentMethodStrategy:theme:language:sessionContext:deeplink:metadata:search:handoff:experiments:features:customer:customerUplinkSession:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -28701,13 +28769,13 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "CustomerUplinkSession",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -28715,8 +28783,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:14AtomicTransact0A6ConfigV11publicToken5scope5tasks13linkedAccount29deferredPaymentMethodStrategy5theme8language14sessionContext8deeplink8metadata6search7handoff11experiments8features8customer16uplinkSessionUrlACSS_AC9ScopeTypeOSayAC4TaskVGSSSgAC08DeferredklM0OSgAC5ThemeVSSAyC8DeeplinkVSgSDyS2SGSgAC6SearchVSgSaySSGSgAC11ExperimentsVSgAC8FeaturesVSgAC8CustomerVSgAYtcfc",
-            "mangledName": "$s14AtomicTransact0A6ConfigV11publicToken5scope5tasks13linkedAccount29deferredPaymentMethodStrategy5theme8language14sessionContext8deeplink8metadata6search7handoff11experiments8features8customer16uplinkSessionUrlACSS_AC9ScopeTypeOSayAC4TaskVGSSSgAC08DeferredklM0OSgAC5ThemeVSSAyC8DeeplinkVSgSDyS2SGSgAC6SearchVSgSaySSGSgAC11ExperimentsVSgAC8FeaturesVSgAC8CustomerVSgAYtcfc",
+            "usr": "s:14AtomicTransact0A6ConfigV11publicToken5scope5tasks13linkedAccount29deferredPaymentMethodStrategy5theme8language14sessionContext8deeplink8metadata6search7handoff11experiments8features8customer0X13UplinkSessionACSS_AC9ScopeTypeOSayAC4TaskVGSSSgAC08DeferredklM0OSgAC5ThemeVSSAyC8DeeplinkVSgSDyS2SGSgAC6SearchVSgSaySSGSgAC11ExperimentsVSgAC8FeaturesVSgAC8CustomerVSgAC08CustomeryZ0VSgtcfc",
+            "mangledName": "$s14AtomicTransact0A6ConfigV11publicToken5scope5tasks13linkedAccount29deferredPaymentMethodStrategy5theme8language14sessionContext8deeplink8metadata6search7handoff11experiments8features8customer0X13UplinkSessionACSS_AC9ScopeTypeOSayAC4TaskVGSSSgAC08DeferredklM0OSgAC5ThemeVSSAyC8DeeplinkVSgSDyS2SGSgAC6SearchVSgSaySSGSgAC11ExperimentsVSgAC8FeaturesVSgAC8CustomerVSgAC08CustomeryZ0VSgtcfc",
             "moduleName": "AtomicTransact",
             "declAttributes": [
               "AccessControl",
@@ -34889,6 +34957,102 @@
                 "implicit": true,
                 "throwing": true,
                 "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV9hashValueSivp",
+                "mangledName": "$s14AtomicTransact0A6ConfigV8DeeplinkV9hashValueSivp",
+                "moduleName": "AtomicTransact",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV9hashValueSivg",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV8DeeplinkV9hashValueSivg",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV4hash4intoys6HasherVz_tF",
+                "mangledName": "$s14AtomicTransact0A6ConfigV8DeeplinkV4hash4intoys6HasherVz_tF",
+                "moduleName": "AtomicTransact",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Deeplink",
+                    "printedName": "AtomicTransact.AtomicConfig.Deeplink",
+                    "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Deeplink",
+                    "printedName": "AtomicTransact.AtomicConfig.Deeplink",
+                    "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV2eeoiySbAE_AEtFZ",
+                "mangledName": "$s14AtomicTransact0A6ConfigV8DeeplinkV2eeoiySbAE_AEtFZ",
+                "moduleName": "AtomicTransact",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
               }
             ],
             "declKind": "Struct",
@@ -34930,10 +35094,24 @@
               },
               {
                 "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
                 "name": "Sendable",
                 "printedName": "Sendable",
                 "usr": "s:s8SendableP",
                 "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
               },
               {
                 "kind": "Conformance",
@@ -37942,6 +38120,322 @@
             "declKind": "Struct",
             "usr": "s:14AtomicTransact0A6ConfigV8CustomerV",
             "mangledName": "$s14AtomicTransact0A6ConfigV8CustomerV",
+            "moduleName": "AtomicTransact",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Decodable",
+                "printedName": "Decodable",
+                "usr": "s:Se",
+                "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Encodable",
+                "printedName": "Encodable",
+                "usr": "s:SE",
+                "mangledName": "$sSE"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "CustomerUplinkSession",
+            "printedName": "CustomerUplinkSession",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "url",
+                "printedName": "url",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvp",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvp",
+                "moduleName": "AtomicTransact",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvg",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvg",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  },
+                  {
+                    "kind": "Accessor",
+                    "name": "Set",
+                    "printedName": "Set()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvs",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvs",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "set"
+                  },
+                  {
+                    "kind": "Accessor",
+                    "name": "Modify",
+                    "printedName": "Modify()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvM",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3urlSSvM",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "_modify"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "credential",
+                "printedName": "credential",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvp",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvp",
+                "moduleName": "AtomicTransact",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvg",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvg",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  },
+                  {
+                    "kind": "Accessor",
+                    "name": "Set",
+                    "printedName": "Set()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvs",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvs",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "set"
+                  },
+                  {
+                    "kind": "Accessor",
+                    "name": "Modify",
+                    "printedName": "Modify()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvM",
+                    "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV10credentialSSvM",
+                    "moduleName": "AtomicTransact",
+                    "implicit": true,
+                    "accessorKind": "_modify"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(url:credential:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CustomerUplinkSession",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3url10credentialAESS_SStcfc",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV3url10credentialAESS_SStcfc",
+                "moduleName": "AtomicTransact",
+                "declAttributes": [
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(from:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CustomerUplinkSession",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Decoder",
+                    "printedName": "any Swift.Decoder",
+                    "usr": "s:s7DecoderP"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV4fromAEs7Decoder_p_tKcfc",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV4fromAEs7Decoder_p_tKcfc",
+                "moduleName": "AtomicTransact",
+                "implicit": true,
+                "throwing": true,
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Function",
+                "name": "encode",
+                "printedName": "encode(to:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Encoder",
+                    "printedName": "any Swift.Encoder",
+                    "usr": "s:s7EncoderP"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV6encode2toys7Encoder_p_tKF",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV6encode2toys7Encoder_p_tKF",
+                "moduleName": "AtomicTransact",
+                "implicit": true,
+                "throwing": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV",
+            "mangledName": "$s14AtomicTransact0A6ConfigV21CustomerUplinkSessionV",
             "moduleName": "AtomicTransact",
             "declAttributes": [
               "AccessControl",
@@ -41031,27 +41525,27 @@
           },
           {
             "kind": "Var",
-            "name": "uplinkSessionUrl",
-            "printedName": "uplinkSessionUrl",
+            "name": "customerUplinkSession",
+            "printedName": "customerUplinkSession",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "CustomerUplinkSession",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                    "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:14AtomicTransact0A6ConfigV16uplinkSessionUrlSSSgvp",
-            "mangledName": "$s14AtomicTransact0A6ConfigV16uplinkSessionUrlSSSgvp",
+            "usr": "s:14AtomicTransact0A6ConfigV21customerUplinkSessionAC08CustomereF0VSgvp",
+            "mangledName": "$s14AtomicTransact0A6ConfigV21customerUplinkSessionAC08CustomereF0VSgvp",
             "moduleName": "AtomicTransact",
             "declAttributes": [
               "HasStorage",
@@ -41069,21 +41563,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Swift.String?",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
+                        "name": "CustomerUplinkSession",
+                        "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                        "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:14AtomicTransact0A6ConfigV16uplinkSessionUrlSSSgvg",
-                "mangledName": "$s14AtomicTransact0A6ConfigV16uplinkSessionUrlSSSgvg",
+                "usr": "s:14AtomicTransact0A6ConfigV21customerUplinkSessionAC08CustomereF0VSgvg",
+                "mangledName": "$s14AtomicTransact0A6ConfigV21customerUplinkSessionAC08CustomereF0VSgvg",
                 "moduleName": "AtomicTransact",
                 "implicit": true,
                 "accessorKind": "get"
@@ -46062,6 +46556,183 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TransactDestination",
+        "printedName": "TransactDestination",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(session:deeplink:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TransactDestination",
+                "printedName": "AtomicTransact.TransactDestination",
+                "usr": "s:14AtomicTransact0B11DestinationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TransactSession",
+                "printedName": "AtomicTransact.TransactSession",
+                "usr": "s:14AtomicTransact0B7SessionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Deeplink",
+                "printedName": "AtomicTransact.AtomicConfig.Deeplink",
+                "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:14AtomicTransact0B11DestinationV7session8deeplinkAcA0B7SessionC_AA0A6ConfigV8DeeplinkVtcfc",
+            "mangledName": "$s14AtomicTransact0B11DestinationV7session8deeplinkAcA0B7SessionC_AA0A6ConfigV8DeeplinkVtcfc",
+            "moduleName": "AtomicTransact",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14AtomicTransact0B11DestinationV4bodyQrvp",
+            "mangledName": "$s14AtomicTransact0B11DestinationV4bodyQrvp",
+            "moduleName": "AtomicTransact",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14AtomicTransact0B11DestinationV4bodyQrvg",
+                "mangledName": "$s14AtomicTransact0B11DestinationV4bodyQrvg",
+                "moduleName": "AtomicTransact",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:14AtomicTransact0B11DestinationV",
+        "mangledName": "$s14AtomicTransact0B11DestinationV",
+        "moduleName": "AtomicTransact",
+        "intro_iOS": "16.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -51082,27 +51753,27 @@
               },
               {
                 "kind": "Var",
-                "name": "uplinkSessionUrl",
-                "printedName": "uplinkSessionUrl",
+                "name": "customerUplinkSession",
+                "printedName": "customerUplinkSession",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Swift.String?",
+                    "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
+                        "name": "CustomerUplinkSession",
+                        "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                        "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Var",
-                "usr": "s:14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvp",
-                "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvp",
+                "usr": "s:14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvp",
+                "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvp",
                 "moduleName": "AtomicTransact",
                 "declAttributes": [
                   "HasInitialValue",
@@ -51120,21 +51791,21 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Optional",
-                        "printedName": "Swift.String?",
+                        "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                         "children": [
                           {
                             "kind": "TypeNominal",
-                            "name": "String",
-                            "printedName": "Swift.String",
-                            "usr": "s:SS"
+                            "name": "CustomerUplinkSession",
+                            "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                            "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                           }
                         ],
                         "usr": "s:Sq"
                       }
                     ],
                     "declKind": "Accessor",
-                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvg",
-                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvg",
+                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvg",
+                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvg",
                     "moduleName": "AtomicTransact",
                     "implicit": true,
                     "accessorKind": "get"
@@ -51152,21 +51823,21 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Optional",
-                        "printedName": "Swift.String?",
+                        "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession?",
                         "children": [
                           {
                             "kind": "TypeNominal",
-                            "name": "String",
-                            "printedName": "Swift.String",
-                            "usr": "s:SS"
+                            "name": "CustomerUplinkSession",
+                            "printedName": "AtomicTransact.AtomicConfig.CustomerUplinkSession",
+                            "usr": "s:14AtomicTransact0A6ConfigV21CustomerUplinkSessionV"
                           }
                         ],
                         "usr": "s:Sq"
                       }
                     ],
                     "declKind": "Accessor",
-                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvs",
-                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvs",
+                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvs",
+                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvs",
                     "moduleName": "AtomicTransact",
                     "implicit": true,
                     "accessorKind": "set"
@@ -51183,8 +51854,8 @@
                       }
                     ],
                     "declKind": "Accessor",
-                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvM",
-                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV06uplinkC3UrlSSSgvM",
+                    "usr": "s:14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvM",
+                    "mangledName": "$s14AtomicTransact0B7SessionC6ConfigV014customerUplinkC0AA0aD0V08CustomerfC0VSgvM",
                     "moduleName": "AtomicTransact",
                     "implicit": true,
                     "accessorKind": "_modify"
@@ -51308,6 +51979,84 @@
               "Custom",
               "AccessControl",
               "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "prewarm",
+            "printedName": "prewarm(scope:tasks:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScopeType",
+                "printedName": "AtomicTransact.AtomicConfig.ScopeType",
+                "usr": "s:14AtomicTransact0A6ConfigV9ScopeTypeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[AtomicTransact.AtomicConfig.Task]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Task",
+                    "printedName": "AtomicTransact.AtomicConfig.Task",
+                    "usr": "s:14AtomicTransact0A6ConfigV4TaskV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14AtomicTransact0B7SessionC7prewarm5scope5tasksyAA0A6ConfigV9ScopeTypeO_SayAH4TaskVGtF",
+            "mangledName": "$s14AtomicTransact0B7SessionC7prewarm5scope5tasksyAA0A6ConfigV9ScopeTypeO_SayAH4TaskVGtF",
+            "moduleName": "AtomicTransact",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "push",
+            "printedName": "push(_:onto:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Deeplink",
+                "printedName": "AtomicTransact.AtomicConfig.Deeplink",
+                "usr": "s:14AtomicTransact0A6ConfigV8DeeplinkV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UINavigationController",
+                "printedName": "UIKit.UINavigationController",
+                "usr": "c:objc(cs)UINavigationController"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14AtomicTransact0B7SessionC4push_4ontoyAA0A6ConfigV8DeeplinkV_So22UINavigationControllerCtF",
+            "mangledName": "$s14AtomicTransact0B7SessionC4push_4ontoyAA0A6ConfigV8DeeplinkV_So22UINavigationControllerCtF",
+            "moduleName": "AtomicTransact",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
               "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
@@ -54985,6 +55734,20 @@
       },
       {
         "kind": "Import",
+        "name": "MuppetIOS",
+        "printedName": "MuppetIOS",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -55026,6 +55789,13 @@
       },
       {
         "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -55033,6 +55803,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
       },
       {
         "kind": "Import",
@@ -55227,6 +56004,27 @@
       },
       {
         "kind": "Import",
+        "name": "MuppetIOS",
+        "printedName": "MuppetIOS",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
         "name": "Combine",
         "printedName": "Combine",
         "declKind": "Import",
@@ -55253,6 +56051,30 @@
         "kind": "Import",
         "name": "Uplink",
         "printedName": "Uplink",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "LocalAuthentication",
+        "printedName": "LocalAuthentication",
+        "declKind": "Import",
+        "moduleName": "AtomicTransact"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "AtomicTransact"
       },
@@ -55927,6 +56749,272 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEBrowserCoordinator.swift",
+      "kind": "Array",
+      "offset": 1255,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEBrowserCoordinator.swift",
+      "kind": "FloatLiteral",
+      "offset": 1708,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEHost.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2984,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEHost.swift",
+      "kind": "Array",
+      "offset": 4487,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1779,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1871,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2397,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "StringLiteral",
+      "offset": 2781,
+      "length": 26,
+      "value": "\"Tap {button} to Continue\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "StringLiteral",
+      "offset": 2843,
+      "length": 10,
+      "value": "\"Tap here\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "StringLiteral",
+      "offset": 2883,
+      "length": 10,
+      "value": "\"{button}\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "StringLiteral",
+      "offset": 2932,
+      "length": 13,
+      "value": "\"{direction}\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3174,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3456,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPrompt.swift",
+      "kind": "StringLiteral",
+      "offset": 4831,
+      "length": 21,
+      "value": "\"square.and.arrow.up\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 613,
+      "length": 2,
+      "value": "44"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1842,
+      "length": 2,
+      "value": "84"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4805,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "FloatLiteral",
+      "offset": 5709,
+      "length": 4,
+      "value": "0.16"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "FloatLiteral",
+      "offset": 5722,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5733,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5743,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "FloatLiteral",
+      "offset": 5959,
+      "length": 4,
+      "value": "0.18"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "FloatLiteral",
+      "offset": 5972,
+      "length": 4,
+      "value": "0.49"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "FloatLiteral",
+      "offset": 5984,
+      "length": 3,
+      "value": "0.2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5996,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "Array",
+      "offset": 10751,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "Array",
+      "offset": 10912,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "Array",
+      "offset": 10974,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11291,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11466,
+      "length": 2,
+      "value": "23"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11519,
+      "length": 2,
+      "value": "28"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11572,
+      "length": 2,
+      "value": "48"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11681,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11778,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "BooleanLiteral",
+      "offset": 29203,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 29923,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "IntegerLiteral",
+      "offset": 30109,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/ASSE\/ASSEPromptOverlays.swift",
+      "kind": "BooleanLiteral",
+      "offset": 30242,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Data\/API Models\/TransactAPIAccount.swift",
       "kind": "Array",
       "offset": 4109,
@@ -56433,168 +57521,168 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/Atomic.swift",
       "kind": "BooleanLiteral",
-      "offset": 12445,
+      "offset": 12889,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/Atomic.swift",
       "kind": "BooleanLiteral",
-      "offset": 13576,
+      "offset": 14020,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 6423,
+      "offset": 6467,
       "length": 9,
       "value": "\"pay-now\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 10729,
+      "offset": 10773,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 10766,
+      "offset": 10810,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 10802,
+      "offset": 10846,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 10839,
+      "offset": 10883,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17576,
+      "offset": 17620,
       "length": 11,
       "value": "\"user-link\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17651,
+      "offset": 17695,
       "length": 15,
       "value": "\"employer-link\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17719,
+      "offset": 17763,
       "length": 10,
       "value": "\"pay-link\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17801,
+      "offset": 17845,
       "length": 8,
       "value": "\"custom\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 19146,
+      "offset": 19200,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 24576,
+      "offset": 24630,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32495,
+      "offset": 33256,
       "length": 5,
       "value": "\"ios\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32766,
+      "offset": 33527,
       "length": 49,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32790,
+      "offset": 33551,
       "length": 1,
       "value": "\".\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32814,
+      "offset": 33575,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 32854,
+      "offset": 33615,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32891,
+      "offset": 33652,
       "length": 26,
       "value": "\".\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 32916,
+      "offset": 33677,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 33071,
+      "offset": 33832,
       "length": 18,
       "value": "\"MinimumOSVersion\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "StringLiteral",
-      "offset": 39014,
+      "offset": 39773,
       "length": 10,
       "value": "\"language\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 39184,
+      "offset": 39948,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/AtomicConfig.swift",
       "kind": "Dictionary",
-      "offset": 40959,
+      "offset": 41723,
       "length": 115,
       "value": "[(\"en\", [\"en-US\", \"en-CA\"]), (\"es\", [\"es-US\"]), (\"fr\", [\"fr-CA\"]), (\"pt\", [\"pt-BR\"])]"
     },
@@ -56655,6 +57743,20 @@
       "value": "\"Field contains invalid characters\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactDestination.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3034,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactDestination.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3077,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactResponse.swift",
       "kind": "StringLiteral",
       "offset": 2207,
@@ -56664,21 +57766,28 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 11832,
+      "offset": 10555,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14606,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 12327,
+      "offset": 15101,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Public\/TransactSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 12931,
+      "offset": 15705,
       "length": 4,
       "value": "true"
     },
@@ -56755,86 +57864,128 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 1311,
+      "offset": 2816,
       "length": 16,
       "value": "\"sdk.launch_api\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 1400,
+      "offset": 2873,
+      "length": 28,
+      "value": "\"transact.preparation_state\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 2951,
+      "length": 25,
+      "value": "\"transact.preparation_id\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 3013,
+      "length": 21,
+      "value": "\"transact.request_id\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 3111,
       "length": 26,
       "value": "\"transact.ios.source_type\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 1518,
+      "offset": 3229,
       "length": 33,
       "value": "\"transact.ios.presentation_style\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 1764,
+      "offset": 3475,
       "length": 21,
       "value": "\"atomic.task.product\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 7602,
+      "offset": 11151,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 7764,
+      "offset": 11224,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 7808,
+      "offset": 11259,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11378,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11422,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 16832,
+      "offset": 20397,
       "length": 7,
       "value": "\"UIKit\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 16969,
+      "offset": 20548,
       "length": 13,
       "value": "\"full_screen\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 17000,
+      "offset": 20579,
       "length": 7,
       "value": "\"sheet\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Analytics.swift",
       "kind": "StringLiteral",
-      "offset": 17715,
+      "offset": 21294,
       "length": 31,
       "value": "\"com.atomicfi.transact.network\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Logger.swift",
       "kind": "StringLiteral",
-      "offset": 322,
+      "offset": 321,
       "length": 10,
       "value": "\"transact\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/Logger.swift",
+      "kind": "StringLiteral",
+      "offset": 488,
+      "length": 12,
+      "value": "\"TransactJS\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TelemetryClient.swift",
@@ -56947,6 +58098,69 @@
       "offset": 2243,
       "length": 22,
       "value": "\"process.architecture\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 137,
+      "length": 23,
+      "value": "\"atomicTransactConsole\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3663,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 3742,
+      "length": 7,
+      "value": "\"level\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 3768,
+      "length": 6,
+      "value": "\"text\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 3837,
+      "length": 7,
+      "value": "\"debug\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 3894,
+      "length": 6,
+      "value": "\"info\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 3949,
+      "length": 5,
+      "value": "\"log\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 4002,
+      "length": 6,
+      "value": "\"warn\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Utils\/TransactConsole.swift",
+      "kind": "StringLiteral",
+      "offset": 4060,
+      "length": 7,
+      "value": "\"error\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactLoadingOverlay.swift",
@@ -57103,6 +58317,13 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactSessionPreparation.swift",
+      "kind": "Array",
+      "offset": 272,
+      "length": 2,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "StringLiteral",
       "offset": 435,
@@ -57147,58 +58368,212 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "StringLiteral",
-      "offset": 742,
+      "offset": 746,
+      "length": 20,
+      "value": "\"navigation_timeout\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 800,
+      "length": 20,
+      "value": "\"webview_terminated\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 850,
       "length": 16,
       "value": "\"transact_error\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4952,
+      "offset": 964,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4997,
+      "offset": 1529,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1552,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1580,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1621,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "Array",
+      "offset": 1663,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1692,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1727,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1750,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6920,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6957,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5198,
+      "offset": 7158,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 13121,
+      "offset": 16864,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22148,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+Presentation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9373,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+Presentation.swift",
       "kind": "BooleanLiteral",
-      "offset": 7446,
+      "offset": 12793,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+Presentation.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 3822,
+      "length": 19,
+      "value": "\"account.apple.com\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4020,
+      "length": 12,
+      "value": "\"apple.logo\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4049,
+      "length": 20,
+      "value": "\"Sign in with Apple\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4079,
+      "length": 35,
+      "value": "\"Sign in using your\nApple Account\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
       "kind": "BooleanLiteral",
-      "offset": 10759,
-      "length": 4,
-      "value": "true"
+      "offset": 4142,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4306,
+      "length": 12,
+      "value": "\"apple.logo\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4327,
+      "length": 18,
+      "value": "\"You're signed in\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4354,
+      "length": 10,
+      "value": "\"Verified\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4374,
+      "length": 39,
+      "value": "\"Tap {button} {direction}\nto continue\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/Views\/TransactViewController+SSO.swift",
+      "kind": "StringLiteral",
+      "offset": 4428,
+      "length": 26,
+      "value": "\"Tap {button} to continue\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/AtomicTransact\/FrameworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 228,
       "length": 8,
-      "value": "\"3.38.0\""
+      "value": "\"3.39.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Shared\/AtomicDebug.swift",
@@ -57210,7 +58585,7 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/Frameworks\/Shared\/AtomicDebug.swift",
       "kind": "BooleanLiteral",
-      "offset": 1000,
+      "offset": 981,
       "length": 5,
       "value": "false"
     }

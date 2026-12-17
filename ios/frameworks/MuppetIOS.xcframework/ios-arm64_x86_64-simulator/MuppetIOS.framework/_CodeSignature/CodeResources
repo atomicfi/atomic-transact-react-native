@@ -6,11 +6,11 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		bKXGeMbpkMdo5/jL4mve9iGVQsU=
+		bjcS+LNjmXkrB4SLyHe9XHz0xno=
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WUEdRuQfVmMEdGe2al/4dIoICss=
+		F7sR6aM07Tlm3irQRVpcwkCu1B8=
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		CyqCVE4PRhRJd+5st8jPdqIxQx0=
+		WbMLClF7GDbfIZvMYEkesdRpNJQ=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -59,7 +59,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -87,14 +87,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3yeFpVorHQiy12j+BT+TurbqMrxd1v5gTvpleGfGDfU=
+			DKiUWVDF5s/NIqVIox8HQRsxvNwPu9KNqxtAgrcky+0=
 			</data>
 		</dict>
 		<key>Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -122,7 +122,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZYyYZrfhOnUx0kTpz927WE40fWq1n8Z7zLUHI9E1tMA=
+			MadXp9Yvra0Fcze80gMfPh5y4RFNlQrUj3X+gMQYI40=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

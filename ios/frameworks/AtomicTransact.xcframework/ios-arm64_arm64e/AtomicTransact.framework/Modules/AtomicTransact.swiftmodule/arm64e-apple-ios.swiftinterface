@@ -5,6 +5,7 @@
 @_exported import AtomicTransact
 import Combine
 import Foundation
+import LocalAuthentication
 import MuppetIOS
 import Network
 import OSLog
@@ -730,7 +731,7 @@ public enum Atomic {
 }
 public struct AtomicConfig : Swift.Codable, Swift.Sendable {
   #if compiler(>=5.3) && $NonescapableTypes
-  public init(publicToken: Swift.String, scope: AtomicTransact.AtomicConfig.ScopeType, tasks: [AtomicTransact.AtomicConfig.Task], linkedAccount: Swift.String? = nil, deferredPaymentMethodStrategy: AtomicTransact.AtomicConfig.DeferredPaymentMethodStrategy? = nil, theme: AtomicTransact.AtomicConfig.Theme = Theme(dark: .system), language: Swift.String = Self.defaultLanguage, sessionContext: Swift.String? = nil, deeplink: AtomicTransact.AtomicConfig.Deeplink? = nil, metadata: [Swift.String : Swift.String]? = nil, search: AtomicTransact.AtomicConfig.Search? = nil, handoff: [Swift.String]? = nil, experiments: AtomicTransact.AtomicConfig.Experiments? = nil, features: AtomicTransact.AtomicConfig.Features? = nil, customer: AtomicTransact.AtomicConfig.Customer? = nil, uplinkSessionUrl: Swift.String? = nil)
+  public init(publicToken: Swift.String, scope: AtomicTransact.AtomicConfig.ScopeType, tasks: [AtomicTransact.AtomicConfig.Task], linkedAccount: Swift.String? = nil, deferredPaymentMethodStrategy: AtomicTransact.AtomicConfig.DeferredPaymentMethodStrategy? = nil, theme: AtomicTransact.AtomicConfig.Theme = Theme(dark: .system), language: Swift.String = Self.defaultLanguage, sessionContext: Swift.String? = nil, deeplink: AtomicTransact.AtomicConfig.Deeplink? = nil, metadata: [Swift.String : Swift.String]? = nil, search: AtomicTransact.AtomicConfig.Search? = nil, handoff: [Swift.String]? = nil, experiments: AtomicTransact.AtomicConfig.Experiments? = nil, features: AtomicTransact.AtomicConfig.Features? = nil, customer: AtomicTransact.AtomicConfig.Customer? = nil, customerUplinkSession: AtomicTransact.AtomicConfig.CustomerUplinkSession? = nil)
   #endif
   public struct Task : Swift.Codable, Swift.Sendable {
     public let product: AtomicTransact.AtomicConfig.ProductType?
@@ -873,7 +874,7 @@ public struct AtomicConfig : Swift.Codable, Swift.Sendable {
       get
     }
   }
-  public struct Deeplink : Swift.Codable, Swift.Sendable {
+  public struct Deeplink : Swift.Codable, Swift.Hashable, Swift.Sendable {
     public enum Step {
       case searchCompany
       case searchPayroll
@@ -907,7 +908,12 @@ public struct AtomicConfig : Swift.Codable, Swift.Sendable {
     public static func step(_ step: AtomicTransact.AtomicConfig.Deeplink.Step) -> AtomicTransact.AtomicConfig.Deeplink
     public init(app: AtomicTransact.AtomicConfig.Deeplink.App)
     public static func app(_ app: AtomicTransact.AtomicConfig.Deeplink.App) -> AtomicTransact.AtomicConfig.Deeplink
+    public static func == (a: AtomicTransact.AtomicConfig.Deeplink, b: AtomicTransact.AtomicConfig.Deeplink) -> Swift.Bool
     public func encode(to encoder: any Swift.Encoder) throws
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
     public init(from decoder: any Swift.Decoder) throws
   }
   public struct DemoMode : Swift.Codable, Swift.Sendable {
@@ -976,6 +982,13 @@ public struct AtomicConfig : Swift.Codable, Swift.Sendable {
     public func encode(to encoder: any Swift.Encoder) throws
     public init(from decoder: any Swift.Decoder) throws
   }
+  public struct CustomerUplinkSession : Swift.Codable, Swift.Sendable {
+    public var url: Swift.String
+    public var credential: Swift.String
+    public init(url: Swift.String, credential: Swift.String)
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
   public struct NavigationOptions : Swift.Codable, Swift.Sendable {
     public var showBackButton: Swift.Bool?
     public var showBackButtonText: Swift.Bool?
@@ -1030,7 +1043,7 @@ public struct AtomicConfig : Swift.Codable, Swift.Sendable {
   public var experiments: AtomicTransact.AtomicConfig.Experiments?
   public var features: AtomicTransact.AtomicConfig.Features?
   public var customer: AtomicTransact.AtomicConfig.Customer?
-  public let uplinkSessionUrl: Swift.String?
+  public let customerUplinkSession: AtomicTransact.AtomicConfig.CustomerUplinkSession?
   public static var defaultLanguage: Swift.String {
     get
   }
@@ -1188,6 +1201,15 @@ public struct TransactDataResponse : Swift.Codable, Swift.Sendable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
+@available(iOS 16.0, *)
+@_Concurrency.MainActor @preconcurrency public struct TransactDestination : SwiftUICore.View {
+  @_Concurrency.MainActor @preconcurrency public init(session: AtomicTransact.TransactSession, deeplink: AtomicTransact.AtomicConfig.Deeplink)
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  @available(iOS 16.0, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s14AtomicTransact0B11DestinationV4bodyQrvp", 0) __
+}
 public enum TransactEnvironment : Swift.Sendable {
   case production
   case sandbox
@@ -1307,11 +1329,13 @@ public enum TransactError : Swift.Error, Swift.Codable, Swift.Sendable {
     public var experiments: AtomicTransact.AtomicConfig.Experiments?
     public var features: AtomicTransact.AtomicConfig.Features?
     public var customer: AtomicTransact.AtomicConfig.Customer?
-    public var uplinkSessionUrl: Swift.String?
+    public var customerUplinkSession: AtomicTransact.AtomicConfig.CustomerUplinkSession?
   }
   @_Concurrency.MainActor convenience public init(publicToken: Swift.String, environment: AtomicTransact.TransactEnvironment = .production)
   @discardableResult
   @_Concurrency.MainActor final public func present(from source: UIKit.UIViewController, presentationStyle: UIKit.UIModalPresentationStyle = .formSheet, scope: AtomicTransact.AtomicConfig.ScopeType, tasks: [AtomicTransact.AtomicConfig.Task]) -> AtomicTransact.TransactSession.TransactHandle
+  @_Concurrency.MainActor final public func prewarm(scope: AtomicTransact.AtomicConfig.ScopeType, tasks: [AtomicTransact.AtomicConfig.Task])
+  @_Concurrency.MainActor final public func push(_ deeplink: AtomicTransact.AtomicConfig.Deeplink, onto navigationController: UIKit.UINavigationController)
   @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class TransactHandle {
     @_Concurrency.MainActor final public func hide(animated: Swift.Bool = true)
     @_Concurrency.MainActor final public func pause(animated: Swift.Bool = true) throws(AtomicTransact.Atomic.PauseTransactError)
@@ -1448,6 +1472,8 @@ extension AtomicTransact.TransactDataResponse.ValidationErrorType : Swift.RawRep
 extension AtomicTransact.TransactDataResponse.CardData.CardType : Swift.Equatable {}
 extension AtomicTransact.TransactDataResponse.CardData.CardType : Swift.Hashable {}
 extension AtomicTransact.TransactDataResponse.CardData.CardType : Swift.RawRepresentable {}
+@available(iOS 16.0, *)
+extension AtomicTransact.TransactDestination : Swift.Sendable {}
 extension AtomicTransact.TransactSession : Swift.Sendable {}
 extension AtomicTransact.TransactSession.TransactHandle : Swift.Sendable {}
 extension AtomicTransact.TransactTaskStatusUpdate.TaskStatus : Swift.Equatable {}
