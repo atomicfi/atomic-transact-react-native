@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Jva07s2EKQ1q2CUjF8f3USGdFqA=
+		bOb6XgMmVdHuM9+ahGRiDrOHdK8=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		b4m07QqH4DZuRP3wo/AWzen+WJA=
+		/4zfFm3wmZvifaYEo0ECSKvyFz4=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		l27QJVUxCQ3XFT3HCi+5xACgPFA=
+		zKSpamytFRjImKWLTJMmRWJ43sM=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		SemceUvHo05awHxKehn7I3esb1c=
+		BXeCizJPW+0aNp8Z3Xg2skBuV+8=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		l27QJVUxCQ3XFT3HCi+5xACgPFA=
+		zKSpamytFRjImKWLTJMmRWJ43sM=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mPp4Hj9LFhf+oSC1R8azWenHY2g=
+		MFOO4kVxSgLcusJycirlghbRLNo=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		b4m07QqH4DZuRP3wo/AWzen+WJA=
+		/4zfFm3wmZvifaYEo0ECSKvyFz4=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		jExvFhY75SBssz/HlLjdZNp4XrA=
+		A3zcBcOUCcDTARP18TlKJlQEdz8=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		qidteheCnNsrOsSCwySkjxWTNZM=
+		t3ks+xudzyF8EPstFBO3hsEjWWU=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		jExvFhY75SBssz/HlLjdZNp4XrA=
+		A3zcBcOUCcDTARP18TlKJlQEdz8=
 		</data>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wpjR2+EYbtrg8S8PIdJMSlsfJhE=
+		1I+m5yVuwnPHXTT0BZhFymO40NY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wirNN7aK0rviGAaKp9CcjjbLZwLwOLZMWDy0/abhj4Y=
+			QJkExrTwZ7mTA1TPi6Jv35Xix9O9nTQcjK2nbWtqQT0=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			93CWPYhacRzE/wnP1uxVk9YwOUHz0QpaSnf/BMmj2/I=
+			t+ZvzDGgqHnlR3rnpxZTZA07J4tA4d8cd880DIdxgDo=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jX9Zoc5LjYAFxHAGohm/AZw3UHQwjbw8/FRW/8tak/U=
+			U8N5EwHy/0AqeSgaSkduvIjyAbrZ7POIzhd84dhFuww=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			93CWPYhacRzE/wnP1uxVk9YwOUHz0QpaSnf/BMmj2/I=
+			t+ZvzDGgqHnlR3rnpxZTZA07J4tA4d8cd880DIdxgDo=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YpnF9tX6OL+STATeGzvTRIgnm9XQAPWCPkXOwX0WAJg=
+			yjtTJgKE8lRM17cPb4KXzYJXpZmj8WkR9Y5sWwZQfqc=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wirNN7aK0rviGAaKp9CcjjbLZwLwOLZMWDy0/abhj4Y=
+			QJkExrTwZ7mTA1TPi6Jv35Xix9O9nTQcjK2nbWtqQT0=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EB6xE/8Nk6cVAgRlds7vBS4x2KydZG+VjpZbmlfDeDE=
+			FWhBmdrog/HOEV/wlQgAq/7pVcYctfggPXHRma4Xksk=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LshGLc8JjlASTM0kVNO9YTO6WTkVULSIUZrmqQ/kUDY=
+			xPu2vPnub5/s3q+Cv4dnaHAkey0bFmjaHTxISge80xw=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EB6xE/8Nk6cVAgRlds7vBS4x2KydZG+VjpZbmlfDeDE=
+			FWhBmdrog/HOEV/wlQgAq/7pVcYctfggPXHRma4Xksk=
 			</data>
 		</dict>
 		<key>Modules/AtomicTransact.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			blqeUyUEUKlYX2qpNSgIfHrBB5+5SuvZl8jJZ5oTC74=
+			enbqX2OFSsW7cLLiwkvQXI0Sy8ewDrYneCT/TVzyA7E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -54,8 +54,11 @@ public enum PageEvent : Uplink.Event {
   final public let events: MuppetIOS.AsyncEmitter<any Uplink.Event>
   public var muppet: MuppetIOS.Muppet
   public func setAPIHost(_ host: Swift.String)
+  @discardableResult
+  public func trust(key: Foundation.Data) async -> Swift.Bool
+  public func trusted() async -> [Foundation.Data]
   #if compiler(>=5.3) && $NonescapableTypes
-  public convenience init(controller: UIKit.UIViewController, existingBrowser browser: MuppetIOS.Browser? = nil) async
+  public convenience init(controller: UIKit.UIViewController, websiteDataStore: WebKit.WKWebsiteDataStore? = nil, existingBrowser browser: MuppetIOS.Browser? = nil) async
   #endif
   public func connect(session: Swift.String) async throws(Uplink.UplinkError)
   public func accept() async
