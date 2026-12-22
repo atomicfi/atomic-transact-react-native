@@ -4,7 +4,7 @@ package = JSON.parse(File.read(File.join(__dir__, "package.json")))
 folly_compiler_flags = '-DFOLLY_NO_CONFIG -DFOLLY_MOBILE=1 -DFOLLY_USE_LIBCPP=1 -Wno-comma -Wno-shorten-64-to-32'
 
 Pod::Spec.new do |s|
-  s.name         = "atomicfi-transact-react-native"
+  s.name         = "atomicfi_transact_react_native"
   s.version      = package["version"]
   s.summary      = package["description"]
   s.homepage     = package["homepage"]
@@ -18,11 +18,13 @@ Pod::Spec.new do |s|
   # The Swift Package Manager manifest matches the glob above but is not pod source.
   s.exclude_files = "ios/Package.swift"
 
-  s.vendored_frameworks = [
-    "ios/frameworks/AtomicTransact.xcframework",
-    "ios/frameworks/MuppetIOS.xcframework",
-    "ios/frameworks/Uplink.xcframework"
-  ]
+  # React Native installs the Swift package in the Pods project during post_install.
+  if respond_to?(:spm_dependency, true)
+    spm_dependency(s,
+      url: "https://github.com/atomicfi/atomic-transact-ios.git",
+      requirement: { kind: "exactVersion", version: "3.39.0" },
+      products: ["AtomicTransact"])
+  end
 
   # Use install_modules_dependencies helper to install the dependencies if React Native version >=0.71.0.
   # See https://github.com/facebook/react-native/blob/febf6b7f33fdb4904669f99d795eba4c0f95d7bf/scripts/cocoapods/new_architecture.rb#L79.

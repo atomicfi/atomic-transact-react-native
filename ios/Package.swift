@@ -19,12 +19,8 @@ let reactHeaders: [Target.Dependency] = [
     .product(name: "ReactNativeDependenciesHeaders", package: "ReactNative"),
 ]
 
-// Both source targets live in this directory. Keep SwiftPM from scanning the
-// vendored frameworks (their PrivacyInfo.xcprivacy files would be picked up as
-// duplicate resources), the CocoaPods-era Xcode project, and the bridging
-// header, which only CocoaPods uses.
+// Exclude the Xcode project and the bridging header used only by CocoaPods.
 let notSources = [
-    "frameworks",
     "TransactReactNative.xcodeproj",
     "TransactReactNative-Bridging-Header.h",
 ]
@@ -55,9 +51,21 @@ let package = Package(
             exclude: notSources,
             sources: ["TransactReactNative.swift"]
         ),
-        .binaryTarget(name: "AtomicTransact", path: "frameworks/AtomicTransact.xcframework"),
-        .binaryTarget(name: "MuppetIOS", path: "frameworks/MuppetIOS.xcframework"),
-        .binaryTarget(name: "Uplink", path: "frameworks/Uplink.xcframework"),
+        .binaryTarget(
+            name: "AtomicTransact",
+            url: "https://github.com/atomicfi/atomic-transact-ios/releases/download/3.39.0/AtomicTransact.xcframework.zip",
+            checksum: "97dc31260c55c590d30208ce305ff51ba238301cd1eb909ebe05e539d40072ca"
+        ),
+        .binaryTarget(
+            name: "MuppetIOS",
+            url: "https://github.com/atomicfi/atomic-transact-ios/releases/download/3.39.0/MuppetIOS.xcframework.zip",
+            checksum: "30c38a0748de1897096d8ab435b750fac710b2a9f4ced64c2c02198fd7096c59"
+        ),
+        .binaryTarget(
+            name: "Uplink",
+            url: "https://github.com/atomicfi/atomic-transact-ios/releases/download/3.39.0/Uplink.xcframework.zip",
+            checksum: "15bfc0fdc95a6b7b7eea53fc8dc8704c3c369cc9e4b2f8f870d08640c0a2c246"
+        ),
     ],
     swiftLanguageModes: [.v5]
 )

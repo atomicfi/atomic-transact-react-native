@@ -28,10 +28,10 @@ When creating a new release, replace the following placeholders:
 - `[IMPACT_DESCRIPTION_X]` - Description of the impact of the release on users or systems
 - `[CHANGE_DESCRIPTION_X]` - Description of changes, features, or fixes
 - `[ANDROID_SDK_VERSION]` - Version of the Android SDK (check android/build.gradle)
-- `[IOS_SDK_VERSION]` - Version of the iOS SDK (check atomicfi-transact-react-native.podspec)
+- `[IOS_SDK_VERSION]` - Version of the iOS SDK (check atomicfi_transact_react_native.podspec)
 - `[PREVIOUS_VERSION]` - Previous version for changelog comparison
 
 ### Finding Platform SDK Versions
 
 - **Android SDK Version**: Check `transact_version` in `android/build.gradle`
-- **iOS SDK Version**: Check `AtomicSDK` dependency version in `atomicfi-transact-react-native.podspec`
+- **iOS SDK Version**: Check the `AtomicTransact` exact version in `atomicfi_transact_react_native.podspec` against the release URLs in `ios/Package.swift`.

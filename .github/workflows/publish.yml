@@ -32,7 +32,7 @@ jobs:
             TAG_NAME=$(git describe --tags --abbrev=0)
           fi
           VERSION=${TAG_NAME#v}
-          npm version $VERSION --no-git-tag-version
+          npm version "$VERSION" --no-git-tag-version
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "Updated package.json version to $VERSION"
 
@@ -40,8 +40,7 @@ jobs:
         env:
           VERSION: ${{ steps.version.outputs.version }}
         run: |
-          # Prereleases (anything with a `-` per semver — e.g. *-dynamic,
-          # *-beta.1) publish under a dist-tag derived from the prerelease
+          # Prereleases (e.g. *-beta.1) publish under a dist-tag derived from the prerelease
           # label so they don't displace `latest`. npm rejects prerelease
           # publishes without --tag, so this also prevents the failure mode
           # where a wrapper tag predates the dist-tag mapping.
