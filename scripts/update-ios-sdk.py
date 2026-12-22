@@ -1,18 +1,24 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S pipx run
+# /// script
+# dependencies = ["requests==2.34.2"]
+# ///
+
 """Pin the iOS SDK to the static XCFrameworks in a public Transact release."""
 
 import re
 import sys
 from pathlib import Path
-from urllib.request import urlopen
+
+import requests
 
 if len(sys.argv) != 2 or not re.fullmatch(r"v?[0-9]+[.][0-9]+[.][0-9]+", sys.argv[1]):
     sys.exit("Expected a release version such as 3.39.0")
 
 version = sys.argv[1].lstrip("v")
 base = "https://github.com/atomicfi/atomic-transact-ios/releases/download"
-with urlopen(f"{base}/{version}/checksums.txt", timeout=30) as response:
-    entries = [line.split() for line in response.read().decode().splitlines()]
+response = requests.get(f"{base}/{version}/checksums.txt", timeout=30)
+response.raise_for_status()
+entries = [line.split() for line in response.text.splitlines()]
 
 root = Path(__file__).resolve().parents[1]
 manifest = root / "ios/Package.swift"

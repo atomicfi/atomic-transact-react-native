@@ -115,7 +115,7 @@ ID as `app_client_id`, and the `DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY` secret.
 Pin the reusable workflow to a reviewed commit SHA before sharing the App
 private key. The token used to open the PR is scoped to this repository.
 
-To update locally, run `./scripts/update-ios-sdk.py <version>` with the published
+To update locally, run `uv run scripts/update-ios-sdk.py <version>` with the published
 Transact version. Review the three static ZIP URLs and checksums in
 `ios/Package.swift` and the exact version in `atomicfi_transact_react_native.podspec`
 together.
