@@ -4,61 +4,34 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'iOS SDK version (e.g., 3.27.2)'
+        description: Transact iOS version (e.g. 3.39.0)
         required: true
         type: string
   workflow_call:
     inputs:
       version:
-        description: 'iOS SDK version (e.g., 3.27.2)'
         required: true
         type: string
       app_client_id:
-        description: 'Client ID for the dependency automation GitHub App'
-        required: false
+        required: true
         type: string
     secrets:
       DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY:
-        description: 'Private key for the dependency automation GitHub App'
-        required: false
-      token:
-        description: 'Deprecated personal access token used during App migration'
-        required: false
+        required: true
+    outputs:
+      pr_url:
+        value: ${{ jobs.update.outputs.pr_url }}
 
 jobs:
-  update-ios-sdk:
+  update:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-
+    outputs:
+      pr_url: ${{ steps.pr.outputs.pull-request-url }}
     steps:
-      - name: Determine version
-        id: version
-        env:
-          INPUT_VERSION: ${{ inputs.version }}
-        run: |
-          VERSION="${INPUT_VERSION#v}"
-          if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-            echo "Expected a stable semantic version such as 3.27.2, got: $INPUT_VERSION" >&2
-            exit 1
-          fi
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          echo "branch=chore/update-ios-sdk-${VERSION}" >> "$GITHUB_OUTPUT"
-
-      # A called workflow uses the caller repository's context and secrets. The
-      # App credentials are therefore explicit inputs for cross-repository calls,
-      # while a direct dispatch can use this repository's variable and secret.
-      - name: Create dependency automation token
-        id: app-token
-        if: >-
-          ${{
-            (
-              github.repository == 'atomicfi/atomic-transact-react-native' &&
-              vars.DEPENDENCY_AUTOMATION_APP_CLIENT_ID != ''
-            ) ||
-            inputs.app_client_id != ''
-          }}
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app
         with:
           client-id: ${{ inputs.app_client_id || vars.DEPENDENCY_AUTOMATION_APP_CLIENT_ID }}
           private-key: ${{ secrets.DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY }}
@@ -67,69 +40,39 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
 
-      - name: Require an automation credential
-        env:
-          APP_TOKEN: ${{ steps.app-token.outputs.token }}
-          AUTOMATION_TOKEN: ${{ steps.app-token.outputs.token || secrets.token }}
-        run: |
-          if [[ -z "$AUTOMATION_TOKEN" ]]; then
-            echo "No GitHub App credentials were provided." >&2
-            exit 1
-          fi
-          if [[ -z "$APP_TOKEN" ]]; then
-            echo "::warning::Using the deprecated personal access token. Migrate this caller to the dependency automation GitHub App."
-          fi
-
+      # A reusable workflow runs in the caller's repository context.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: master
           repository: atomicfi/atomic-transact-react-native
-          token: ${{ steps.app-token.outputs.token || secrets.token }}
+          ref: master
+          token: ${{ steps.app.outputs.token }}
+          persist-credentials: false
 
-      - name: Update iOS SDK frameworks
+      - name: Update Transact release pins
+        id: sdk
         env:
-          VERSION: ${{ steps.version.outputs.version }}
-        run: ./scripts/update-ios-sdk.sh "$VERSION"
-
-      - name: Check for changes
-        id: changes
+          VERSION: ${{ inputs.version }}
         run: |
-          if git diff --quiet && git diff --cached --quiet; then
-            echo "has_changes=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          ./scripts/update-ios-sdk.py "$VERSION"
+          echo "version=${VERSION#v}" >> "$GITHUB_OUTPUT"
+          if ! git diff --quiet; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Create Pull Request
-        if: steps.changes.outputs.has_changes == 'true'
-        env:
-          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
-          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.token }}
-          VERSION: ${{ steps.version.outputs.version }}
-          BRANCH: ${{ steps.version.outputs.branch }}
-        run: |
-          if [[ -n "$APP_SLUG" ]]; then
-            [[ "$APP_SLUG" =~ ^[A-Za-z0-9-]+$ ]]
-            BOT_ID="$(gh api "/users/${APP_SLUG}%5Bbot%5D" --jq '.id')"
-            [[ "$BOT_ID" =~ ^[0-9]+$ ]]
-            git config user.name "${APP_SLUG}[bot]"
-            git config user.email "${BOT_ID}+${APP_SLUG}[bot]@users.noreply.github.com"
-          else
-            # Temporary attribution for callers still using the deprecated PAT.
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-          fi
-
-          git checkout -b "$BRANCH"
-          git add ios/frameworks/ atomicfi-transact-react-native.podspec
-          git commit -m "chore: upgrade iOS SDK to ${VERSION}"
-          git push origin "$BRANCH"
-
-          gh pr create \
-            --title "chore: upgrade iOS SDK to ${VERSION}" \
-            --body "Automated upgrade of vendored iOS XCFrameworks to version ${VERSION}.
-
-          **Release notes**: https://github.com/atomicfi/atomic-transact-ios/releases/tag/${VERSION}" \
-            --base master \
-            --head "$BRANCH" \
-            --reviewer atomicfi/sdk
+      - name: Create or update dependency PR
+        id: pr
+        if: steps.sdk.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1
+        with:
+          token: ${{ steps.app.outputs.token }}
+          base: master
+          branch: chore/update-ios-sdk-${{ steps.sdk.outputs.version }}
+          add-paths: |
+            ios/Package.swift
+            atomicfi_transact_react_native.podspec
+          sign-commits: true
+          draft: true
+          title: "chore: upgrade iOS SDK to ${{ steps.sdk.outputs.version }}"
+          commit-message: "chore: upgrade iOS SDK to ${{ steps.sdk.outputs.version }}"
+          body: "Use the static frameworks from [Transact iOS ${{ steps.sdk.outputs.version }}](https://github.com/atomicfi/atomic-transact-ios/releases/tag/${{ steps.sdk.outputs.version }})."
+          team-reviewers: sdk

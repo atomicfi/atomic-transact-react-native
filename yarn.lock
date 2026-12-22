@@ -77,7 +77,7 @@ __metadata:
   peerDependencies:
     "@expo/config-plugins": ">=10"
     react: "*"
-    react-native: "*"
+    react-native: ">=0.75.0"
   peerDependenciesMeta:
     "@expo/config-plugins":
       optional: true

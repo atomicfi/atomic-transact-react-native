@@ -79,7 +79,7 @@ Remember to add tests for your change if possible. Run the unit tests by:
 yarn test
 ```
 
-To edit the Objective-C or Swift files, open `example/ios/TransactReactNativeExample.xcworkspace` in XCode and find the source files at `Pods > Development Pods > @atomicfi/transact-react-native`.
+To edit the Objective-C or Swift files, open `example/ios/AtomicTransactExample.xcworkspace` in Xcode and find the source files at `Pods > Development Pods > atomicfi_transact_react_native`.
 
 To edit the Java or Kotlin files, open `example/android` in Android studio and find the source files at `atomicfi-transact-react-native` under `Android`.
 
@@ -100,7 +100,7 @@ Dependabot branch. When changes are needed, that follow-up commit retriggers
 normal PR checks, and Dependabot may continue to rebase the branch without
 manual intervention.
 
-The dependency automation uses a GitHub App installed only on this repository
+The dependency automation uses a GitHub App with access to this repository
 with `Contents: read and write` and `Pull requests: read and write`. Its client
 ID is stored in the `DEPENDENCY_AUTOMATION_APP_CLIENT_ID` Actions variable and
 its private key in the `DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY` Actions secret.
@@ -108,28 +108,17 @@ The Expo alignment job downscopes its token to contents only, and no dependency
 lifecycle or pull-request-supplied code runs in the job that receives that
 credential.
 
-The same App creates iOS SDK update pull requests, allowing the person who
-triggered an SDK release to review them. Because `update-ios-sdk.yml` is called
-from the iOS repositories, make the variable and secret available to those
-caller repositories (preferably as organization-level Actions configuration
-limited to `atomic-transact-react-native`, `atomic-transact-ios`, and `ios-sdk`)
-and pass them to the reusable workflow. Pin the reusable workflow to its full
-commit SHA before sharing the App private key:
+The same App creates iOS SDK update pull requests. The **Update iOS SDK**
+workflow accepts a public Transact version manually or through a reusable
+workflow call. A caller must pass the release tag as `version`, the App client
+ID as `app_client_id`, and the `DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY` secret.
+Pin the reusable workflow to a reviewed commit SHA before sharing the App
+private key. The token used to open the PR is scoped to this repository.
 
-```yaml
-uses: atomicfi/atomic-transact-react-native/.github/workflows/update-ios-sdk.yml@<full-commit-sha>
-with:
-  version: ${{ needs.get-version.outputs.version }}
-  app_client_id: ${{ vars.DEPENDENCY_AUTOMATION_APP_CLIENT_ID }}
-secrets:
-  DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.DEPENDENCY_AUTOMATION_APP_PRIVATE_KEY }}
-```
-
-The old `token` secret remains as a temporary compatibility fallback while the
-caller workflows migrate. After this reusable-workflow contract is on `master`,
-update `.github/workflows/update_sdk_wrappers.yml` in `atomic-transact-ios` and
-its maintained copy under `ios-sdk/Public/atomic-transact-ios`. Remove their
-`SDK_WRAPPERS_TOKEN` mappings after both callers use the App credentials.
+To update locally, run `uv run scripts/update-ios-sdk.py <version>` with the published
+Transact version. Review the three static ZIP URLs and checksums in
+`ios/Package.swift` and the exact version in `atomicfi_transact_react_native.podspec`
+together.
 
 Security updates remain independent and do not run the fixer automatically. This
 prevents an Expo recommendation from reverting a security remediation.

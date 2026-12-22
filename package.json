@@ -32,6 +32,8 @@
     "*.podspec",
     "!lib/typescript/example",
     "!ios/build",
+    "!ios/frameworks",
+    "!ios/**/*.xcframework",
     "!android/build",
     "!android/gradle",
     "!android/gradlew",
@@ -100,7 +102,7 @@
   "peerDependencies": {
     "@expo/config-plugins": ">=10",
     "react": "*",
-    "react-native": "*"
+    "react-native": ">=0.75.0"
   },
   "peerDependenciesMeta": {
     "@expo/config-plugins": {
